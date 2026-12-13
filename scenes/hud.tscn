@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[node name="HUD" type="CanvasLayer"]
+
+[node name="LocationLabel" type="Label" parent="."]
+offset_left = 8.0
+offset_top = 6.0
+offset_right = 92.0
+offset_bottom = 29.0
+theme_override_colors/font_color = Color(1, 0.96, 0.78, 1)
+theme_override_colors/font_outline_color = Color(0.08, 0.04, 0.14, 1)
+theme_override_constants/outline_size = 5
+text = "Arcade Alley"
