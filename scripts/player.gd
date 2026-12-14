@@ -4,5 +4,5 @@ extends Sprite2D
 
 
 func _process(delta: float) -> void:
-	var direction: Vector2 = Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down").normalized()
+	var direction := Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
 	position += direction * speed * delta
