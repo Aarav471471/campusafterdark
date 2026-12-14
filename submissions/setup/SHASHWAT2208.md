@@ -6,4 +6,4 @@
 
 ## Screenshot
 
-![Keeper standing in Arcade Alley](../campus_after_dark.png)
+![Keeper standing in Arcade Alley](campus_after_dark.png)
