@@ -5,4 +5,4 @@
 - **Godot Version:** `4.8.stable`
 
 ## Screenshot — Keeper in Arcade Alley
-<!-- Will paste GitHub image link here -->
+![Keeper in Arcade Alley](https://github.com/user-attachments/assets/68816fe5-007b-4dca-9cf4-b6b323c89748)
