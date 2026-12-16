@@ -8,7 +8,7 @@
 Increasing `Player`'s `Transform.Position.X` by `80` in `scenes/roof.tscn` (from `320` to `400`) shifted the Keeper's starting spawn position 80 pixels to the right in Arcade Alley while keeping its vertical position fixed at `Y = 200`.
 
 ### Before (`X = 320, Y = 200`)
-<img width="1920" height="1080" alt="Before moving Keeper" src="https://github.com/user-attachments/assets/68b34425-eb17-4b74-93c5-40cf6a7de9ac" />
+![Before moving Keeper](https://github.com/user-attachments/assets/ad8fa967-e647-464a-848d-3ddb9fc6efba)
 
 ### After (`X = 400, Y = 200`)
-<img width="1920" height="1080" alt="After moving Keeper +80px on X" src="https://github.com/user-attachments/assets/ca722bb5-8313-462b-8551-f6dea7c990f5" />
+![After moving Keeper +80px on X](https://github.com/user-attachments/assets/ca722bb5-8313-462b-8551-f6dea7c990f5)
