@@ -3,4 +3,4 @@
 - **Godot Version:** 4.7.1.stable.fedora.a13da4feb
 
 ### Screenshot
-<img width="1920" height="1080" alt="Keeper in Arcade Alley" src="https://github.com/user-attachments/assets/68b34425-eb17-4b74-93c5-40cf6a7de9ac" />
+![Keeper in Arcade Alley](https://github.com/user-attachments/assets/ad8fa967-e647-464a-848d-3ddb9fc6efba)
