@@ -11,4 +11,4 @@ Increasing `Player`'s `Transform.Position.X` by `80` in `scenes/roof.tscn` (from
 <img width="1920" height="1080" alt="Before moving Keeper" src="https://github.com/user-attachments/assets/68b34425-eb17-4b74-93c5-40cf6a7de9ac" />
 
 ### After (`X = 400, Y = 200`)
-<img width="1920" height="1080" alt="After moving Keeper +80px on X" src="https://github.com/user-attachments/assets/78ec27d4-8d64-47f9-88e2-e43d22daec9a" />
+<img width="1920" height="1080" alt="After moving Keeper +80px on X" src="https://github.com/user-attachments/assets/ca722bb5-8313-462b-8551-f6dea7c990f5" />
